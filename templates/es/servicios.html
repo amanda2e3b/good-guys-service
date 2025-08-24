@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Good Guys Service · Servicios</title>
+  <meta name="description" content="Servicios de electricidad, plomería y arreglos en Katy, TX. Trabajo limpio y precios claros.">
+  <link rel="icon" href="/static/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/es/index.html" class="brand">
+        <img src="/static/logo.png" alt="Good Guys Service logo" class="logo">
+        <span class="brand-text">Good Guys Service</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="nav">
+        <a href="/es/servicios.html">Servicios</a>
+        <a href="/es/acerca.html">Acerca de</a>
+        <a href="/es/contacto.html" class="btn">Pedir cotización</a>
+        <a href="#" id="lang-toggle" class="btn btn-outline">ES</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Servicios</h1>
+    <p class="attribution">Servicios confiables y detallados de electricidad, plomería y mantenimiento para tu hogar.</p>
+
+    <section class="svc">
+      <h2 class="center">Lo que hago</h2>
+      <div class="svc-grid">
+
+        <article class="svc-card">
+          <h3>Cercas</h3>
+          <p>Reparaciones, reemplazos e instalación de cercas nuevas.</p>
+        </article>
+
+        <article class="svc-card">
+          <h3>Tablaroca</h3>
+          <p>Parcheo, instalación y acabados lisos.</p>
+        </article>
+
+        <article class="svc-card">
+          <h3>Plomería</h3>
+          <p>Grifos, inodoros, fugas menores y reparaciones pequeñas.</p>
+        </article>
+
+        <article class="svc-card">
+          <h3>Electricidad</h3>
+          <p>Iluminación, interruptores, tomacorrientes y mejoras seguras.</p>
+        </article>
+
+        <article class="svc-card">
+          <h3>Lavado a presión</h3>
+          <p>Entradas de autos, revestimientos y patios renovados.</p>
+        </article>
+
+        <article class="svc-card">
+          <h3>Pisos</h3>
+          <p>Instalación y reparación de madera, azulejo o laminado.</p>
+        </article>
+
+        <article class="svc-card">
+          <h3>Renovaciones del hogar</h3>
+          <p>Remodelaciones de habitaciones y mejoras prácticas.</p>
+        </article>
+
+        <article class="svc-card">
+          <h3>Candelabro</h3>
+          <p>Instalaciones elegantes, cableadas de forma segura y ordenada.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="our-work">
+      <h2 class="center">Nuestro trabajo</h2>
+      <div class="gallery">
+
+        <a href="/static/images/IMG_0076.JPG">
+          <img src="/static/images/IMG_0076.JPG" alt="Foto del proyecto">
+        </a>
+
+        <a href="/static/images/IMG_0078.JPEG">
+          <img src="/static/images/IMG_0078.JPEG" alt="Foto del proyecto">
+        </a>
+
+        <a href="/static/images/IMG_2962.jpg">
+          <img src="/static/images/IMG_2962.jpg" alt="Foto del proyecto">
+        </a>
+
+        <a href="/static/images/PHOTO-2025-08-02-17-38-42.JPG">
+          <img src="/static/images/PHOTO-2025-08-02-17-38-42.JPG" alt="Foto del proyecto">
+        </a>
+
+      </div>
+    </section>
+
+    <section class="featured-video">
+      <div class="featured-video__inner">
+        <div class="featured-video__media">
+          <video poster="/static/images/video_poster_14s.jpg" controls playsinline preload="metadata">
+            <source src="/static/videos/service_showcase.mp4" type="video/mp4">
+            Tu navegador no soporta la etiqueta de video.
+          </video>
+        </div>
+        <div class="featured-video__meta">
+          <h3>Recorrido de un proyecto reciente</h3>
+          <p>Transformación completa de una habitación estándar en un espacio de pruebas nupciales, incluyendo nuevos pisos, iluminación personalizada, instalación de candelabro y pintura completa.</p>
+          <div class="featured-video__cta">
+            <a href="/es/contacto.html" class="btn btn-primary">Pedir cotización</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="center">
+      <p>¿Preguntas o listo para una cotización? Escribe a <a href="mailto:robertorres1270@gmail.com">robertorres1270@gmail.com</a> o llama al <a href="tel:+18322877238">+1 (832) 287-7238</a>.</p>
+    </div>
+
+    <div id="js-lightbox" class="lightbox-modal" aria-hidden="true" role="dialog">
+      <button class="lightbox-btn prev" aria-label="Previous image">‹</button>
+      <img id="js-lightbox-img" alt="Foto ampliada del proyecto">
+      <button class="lightbox-btn next" aria-label="Next image">›</button>
+    </div>
+    
+<script>
+(function(){
+  const EN_TO_ES={"index.html": "index.html", "services.html": "servicios.html", "about.html": "acerca.html", "contact.html": "contacto.html", "privacy.html": "privacidad.html", "thank_you.html": "gracias.html"};
+  const ES_TO_EN=Object.fromEntries(Object.entries(EN_TO_ES).map(([en,es])=>[es,en]));
+  const EN_PRETTY={"": "index.html", "services": "services.html", "about": "about.html", "contact": "contact.html", "privacy": "privacy.html", "thank-you": "thank_you.html"};
+  const ES_PRETTY={"": "index.html", "servicios": "servicios.html", "acerca": "acerca.html", "contacto": "contacto.html", "privacidad": "privacidad.html", "gracias": "gracias.html"};
+  function normalizeFile(p){
+    if(p==="/"||p==="/es/") return "index.html";
+    const parts=p.split("/").filter(Boolean);
+    const last=parts.pop()||"";
+    if(last.includes(".")) return last;
+    if(p.startsWith("/es/")) return ES_PRETTY[last]||"index.html";
+    return EN_PRETTY[last]||"index.html";
+  }
+  const t=document.getElementById("lang-toggle"); if(!t) return;
+  const inES = location.pathname.startsWith("/es/");
+  t.textContent = inES ? "EN" : "ES";
+  t.addEventListener("click",function(e){
+    e.preventDefault();
+    const f=normalizeFile(location.pathname), q=location.search||"", h=location.hash||"";
+    if(inES){
+      const target=ES_TO_EN[f]||f;
+      location.href=(target==="index.html"?"/":`/${target}`)+q+h;
+    }else{
+      const target=EN_TO_ES[f]||f;
+      location.href=(target==="index.html"?"/es/":`/es/${target}`)+q+h;
+    }
+  });
+})();
+</script>
+<script>
+(function(){
+  const btn = document.querySelector('.nav-toggle');
+  const nav = document.querySelector('.nav');
+  if(!btn || !nav) return;
+  function toggle(){
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  btn.addEventListener('click', toggle);
+})();
+</script>
+</body>
+</html>
